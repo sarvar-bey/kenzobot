@@ -1,0 +1,6 @@
+pyTelegramBotAPI
+instaloader
+moviepy
+shazamio
+nest_asyncio
+Flask
